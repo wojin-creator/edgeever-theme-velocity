@@ -1,0 +1,43 @@
+/* Optional. Paste into EdgeEver's note body Custom CSS editor. */
+h1 {
+  font-weight: 350;
+  letter-spacing: -0.025em;
+  border-bottom: 1px solid var(--edgeever-theme-border, #E0DFE5);
+  padding-bottom: 0.35em;
+}
+
+h2,
+h3,
+h4 {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+h5,
+h6 {
+  font-weight: 650;
+  color: var(--edgeever-theme-text-muted, #62616A);
+}
+
+blockquote {
+  border-left: 3px solid var(--edgeever-theme-text-muted, #62616A);
+  border-radius: 4px;
+}
+
+hr {
+  border-color: var(--edgeever-theme-border, #E0DFE5);
+}
+
+:root.dark h1,
+:root.dark hr {
+  border-color: var(--edgeever-theme-border, #38383E);
+}
+
+:root.dark h5,
+:root.dark h6 {
+  color: var(--edgeever-theme-text-muted, #A7A7AF);
+}
+
+:root.dark blockquote {
+  border-left: 3px solid var(--edgeever-theme-text-muted, #A7A7AF);
+}
