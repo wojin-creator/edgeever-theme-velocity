@@ -18,6 +18,10 @@ const styles = `
       box-shadow: var(--velocity-shadow);
       background: var(--workspace-editor);
     }
+    & > .edgeever-workspace-editor header > div:first-child {
+      min-height: 56px;
+      padding-block: 6px;
+    }
     & .edgeever-workspace-sidebar,
     & .edgeever-workspace-memo-list {
       background: var(--workspace-canvas);
