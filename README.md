@@ -1,12 +1,22 @@
 # Velocity for EdgeEver
 
-参考 Obsidian 的 Velocity 默认配色，将浅灰画布、石墨色深色模式和蓝色强调移植到 EdgeEver 的工作区。主题分别调整侧栏、笔记列表、编辑区、悬停和选中态，也覆盖链接、引用、行内代码和代码块。正文默认行高为1.6，阅读宽度为700px，由 EdgeEver 的编辑器设置决定最终排版。
+参考 Obsidian 的 Velocity 默认配色，将浅灰画布、石墨色深色模式和蓝色强调移植到 EdgeEver 的工作区。主题分别调整侧栏、笔记列表、编辑区、悬停和选中态，也覆盖链接、引用、行内代码和代码块。正文默认行高为1.6，阅读宽度为800px，由 EdgeEver 的编辑器设置决定最终排版。
 
 适用于支持 Theme API 1 的 EdgeEver Web 和桌面版。主题清单是独立的 JSON 文件，无需构建。EdgeEver 会按应用当前的明暗模式应用对应配色。
 
 ## 从 GitHub 安装
 
 在 EdgeEver 打开「插件与主题」，粘贴仓库地址 `https://github.com/wojin-creator/edgeever-theme-velocity`，点击安装，然后启用 **Velocity for EdgeEver**。
+
+## 圆角编辑器与列表卡片
+
+启用上面的主题后，在同一安装框粘贴下面的清单地址，安装并启用 **Velocity Workspace**。
+
+```text
+https://raw.githubusercontent.com/wojin-creator/edgeever-theme-velocity/main/workspace/manifest.json
+```
+
+宽度达到1024px的三栏笔记工作区会显示带17px圆角的编辑面板。标题栏、工具栏和正文共用一圈边框，当前笔记以灰色圆角底突出显示。关闭布局插件可恢复宿主布局。插件仅在 Velocity 主题生效时应用样式。
 
 ## 本地安装
 
@@ -20,7 +30,7 @@
 ## 通过 HTTPS 或 GitHub 安装
 
 - 将 `manifest.json` 放到可访问的 HTTPS 静态地址，在「插件与主题」输入文件的完整 URL。跨域托管时需允许 EdgeEver 所在来源读取该文件。
-- 如需使用 GitHub 仓库地址安装，把 `manifest.json` 放在公开仓库根目录，创建 `v1.0.0` Release，并将同一份 `manifest.json` 上传为 Release 资产。在「插件与主题」输入该仓库的 URL。
+- 如需使用 GitHub 仓库地址安装，把 `manifest.json` 放在公开仓库根目录，创建 `v1.1.0` Release，并将同一份 `manifest.json` 上传为 Release 资产。在「插件与主题」输入该仓库的 URL。
 
 ## 可选正文样式
 

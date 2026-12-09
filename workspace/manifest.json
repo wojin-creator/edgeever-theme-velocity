@@ -1,0 +1,12 @@
+{
+  "type": "plugin",
+  "id": "com.wojin.velocity-workspace",
+  "name": "Velocity Workspace",
+  "version": "1.1.0",
+  "apiVersion": "2",
+  "settingsUi": "host",
+  "entry": "./main.js",
+  "platforms": ["web", "desktop"],
+  "permissions": [],
+  "description": "Rounded editor panel and compact note cards for the Velocity theme."
+}
